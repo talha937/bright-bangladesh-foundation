@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Publications — Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+
+<section class="page-hero fade-in">
+  <div class="container">
+    <span class="badge">Resources</span>
+    <h1>Publications</h1>
+    <p>Download our reports, research, and resources.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% if publications %}
+    <div class="grid-3 fade-in">
+      {% for pub in publications %}
+      <div class="card">
+        <div style="font-size:2.5rem; margin-bottom:16px;">📄</div>
+        <h3>{{ pub.title }}</h3>
+        <p style="margin: 10px 0;">{{ pub.description }}</p>
+        <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:20px;">
+          {{ pub.uploaded_at|date:"M d, Y" }}
+        </p>
+        <a href="{{ pub.file.url }}" class="btn btn-primary" download>
+          Download PDF
+        </a>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="text-center fade-in" style="padding: 60px 0;">
+      <div style="font-size:3rem; margin-bottom:16px;">📚</div>
+      <h3>No publications yet</h3>
+      <p style="margin-top:10px;">Check back soon for reports and resources!</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% endblock %}

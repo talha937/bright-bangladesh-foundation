@@ -1,0 +1,145 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Us — Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+
+<!-- WHO WE ARE -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2 fade-in">
+      <div>
+        <span class="badge">Our Story</span>
+        <h2>Making a difference in children's lives</h2>
+        <p style="margin: 16px 0;">Bright Bangladesh Foundation is a non-profit organization dedicated to improving the lives of underprivileged children across Bangladesh through education, healthcare, and community support.</p>
+        <p>Founded with a vision of a brighter future, we work with local communities, volunteers, and global partners to create lasting change.</p>
+        <div style="margin-top: 24px; display:flex; flex-direction:column; gap:12px;">
+          <div style="display:flex; gap:10px; align-items:center;">
+            <span style="color:var(--primary); font-size:1.2rem;">✅</span>
+            <span>Child education and literacy programs</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <span style="color:var(--primary); font-size:1.2rem;">✅</span>
+            <span>Nutrition and healthcare support</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <span style="color:var(--primary); font-size:1.2rem;">✅</span>
+            <span>Community-driven development</span>
+          </div>
+        </div>
+        <a href="{% url 'contact' %}" class="btn btn-primary" style="margin-top:28px;">Get In Touch</a>
+      </div>
+      <div class="about-img-stack fade-in">
+        <img src="{% static 'images/about-photo-2.png' %}" alt="Children" class="about-img-main"/>
+        <img src="{% static 'images/about-photo-1.png' %}" alt="Child" class="about-img-overlay"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ PHOTO COLLAGE — ADD HERE -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">Our Work</span>
+      <h2>Lives We Have Touched</h2>
+    </div>
+    <div class="fade-in">
+      <img src="{% static 'images/about-collage.png' %}" alt="Our Work Collage" style="width:100%; border-radius:16px;"/>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION VISION VALUES -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">What Drives Us</span>
+      <h2>Mission, Vision & Values</h2>
+    </div>
+    <div class="grid-3 fade-in">
+      <div class="card" style="border-top: 4px solid var(--primary);">
+        <div style="font-size:2rem; margin-bottom:16px;">🎯</div>
+        <h3>Our Mission</h3>
+        <p>To empower underprivileged children in Bangladesh with education, nutrition, and healthcare so they can reach their full potential.</p>
+      </div>
+      <div class="card" style="border-top: 4px solid var(--secondary);">
+        <div style="font-size:2rem; margin-bottom:16px;">🌟</div>
+        <h3>Our Vision</h3>
+        <p>A Bangladesh where every child, regardless of background, has equal access to opportunities and a bright future.</p>
+      </div>
+      <div class="card" style="border-top: 4px solid var(--primary);">
+        <div style="font-size:2rem; margin-bottom:16px;">💎</div>
+        <h3>Our Values</h3>
+        <p>Integrity, compassion, transparency, and community — these are the core values that guide everything we do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR APPROACH -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">How We Work</span>
+      <h2>Our Approach</h2>
+      <p>We believe in a holistic approach addressing education, nutrition, healthcare, and emotional wellbeing together.</p>
+    </div>
+    <div class="grid-3 fade-in">
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🎯</div>
+        <h3>Targeted Programs</h3>
+        <p>We identify the most vulnerable communities and design programs specifically for their needs.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🤝</div>
+        <h3>Community Partnership</h3>
+        <p>We work hand in hand with local leaders and families to ensure sustainable impact.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">📊</div>
+        <h3>Measurable Impact</h3>
+        <p>Every program is tracked and evaluated to ensure we are making a real difference.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="impact-strip fade-in">
+  <div class="container">
+    <div class="grid-4">
+      <div style="text-align:center;">
+        <div class="stat-number">1,500+</div>
+        <div class="stat-label">Learners</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">$760K+</div>
+        <div class="stat-label">Raised</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">100,000+</div>
+        <div class="stat-label">Supporters</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">50,000+</div>
+        <div class="stat-label">Volunteers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container text-center fade-in">
+    <h2>Support us and change the course of a child's life today!</h2>
+    <p style="margin: 16px auto 32px; max-width:500px;">Join thousands of supporters making a real difference.</p>
+    <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+      <a href="{% url 'contact' %}" class="btn btn-primary">Donate Now</a>
+      <a href="{% url 'contact' %}" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

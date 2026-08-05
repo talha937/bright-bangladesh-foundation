@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ post.title }} — BBF{% endblock %}
+
+{% block content %}
+
+<section class="page-hero fade-in">
+  <div class="container">
+    <span class="badge">BBF News</span>
+    <h1>{{ post.title }}</h1>
+    <p>By {{ post.author }} &nbsp;·&nbsp; {{ post.created_at|date:"M d, Y" }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:800px;">
+    {% if post.image %}
+    <div class="banner-image fade-in" style="margin-bottom:40px;">
+      <img src="{{ post.image.url }}" alt="{{ post.title }}" style="height:400px; object-fit:cover;"/>
+    </div>
+    {% endif %}
+    <div class="fade-in" style="font-size:1.05rem; line-height:1.9; color:#444;">
+      {{ post.content|linebreaks }}
+    </div>
+    <div style="margin-top:40px;">
+      <a href="{% url 'blog_list' %}" class="btn btn-outline">← Back to Blog</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

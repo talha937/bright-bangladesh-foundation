@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Blog — Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+
+<section class="page-hero fade-in">
+  <div class="container">
+    <span class="badge">Latest Updates</span>
+    <h1>Our Blog</h1>
+    <p>Stories, updates, and insights from the field.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% if posts %}
+    <div class="grid-3 fade-in">
+      {% for post in posts %}
+      <a href="{% url 'blog_detail' post.slug %}" class="blog-card">
+        {% if post.image %}
+          <img src="{{ post.image.url }}" alt="{{ post.title }}"/>
+        {% else %}
+          <img src="{% static 'images/Rectangle_92.png' %}" alt="{{ post.title }}"/>
+        {% endif %}
+        <div class="blog-card-body">
+          <span class="blog-tag">BBF News</span>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.content|truncatewords:20 }}</p>
+          <div class="blog-card-meta">
+            By {{ post.author }} &nbsp;·&nbsp; {{ post.created_at|date:"M d, Y" }}
+          </div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="text-center fade-in" style="padding: 60px 0;">
+      <div style="font-size:3rem; margin-bottom:16px;">📝</div>
+      <h3>No posts yet</h3>
+      <p style="margin-top:10px;">Check back soon for updates from the field!</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% endblock %}

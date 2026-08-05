@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us - Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+<!-- PAGE HERO -->
+<section class="page-hero fade-in">
+    <div class="container">
+        <h1>Contact <span>Us</span></h1>
+        <p>Get in touch with us to support, partner, or learn more about our initiatives.</p>
+    </div>
+
+
+<!-- CONTACT SECTION -->
+<section class="section fade-in">
+    <div class="container">
+        <div class="grid-2">
+            
+            <!-- CONTACT DETAILS -->
+            <div class="contact-info">
+                <div class="section-heading">
+                    <span class="badge">Get In Touch</span>
+                    <h2>We'd Love to Hear From You</h2>
+                    <p>Have questions about our programs or want to support our mission? Reach out directly or fill out the form.</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>📍 Our Location</h3>
+                    <p style="margin-top: 8px;">123 Fifth Avenue, New York, NY 10160</p>
+                </div>
+                
+                <div class="card" style="margin-bottom: 20px;">
+                    <h3>📞 Call Us</h3>
+                    <p style="margin-top: 8px;"><a href="tel:+8801XXXXXXXXX" style="color: var(--primary); font-weight: 600;">+880 1X-XXXX-XXXX</a></p>
+                </div>
+                
+                <div class="card">
+                    <h3>✉️ Email Support</h3>
+                    <p style="margin-top: 8px;"><a href="mailto:info@brightbangladeshfoundation.org" style="color: var(--primary); font-weight: 600;">info@brightbangladeshfoundation.org</a></p>
+                </div>
+            </div>
+
+            <!-- CONTACT FORM CONTAINER -->
+            <div class="contact-form-container card">
+                <form method="POST" action="{% url 'contact' %}" class="contact-form">
+                    {% csrf_token %} <!-- Mandatory security line to stop 403 Forbidden errors -->
+                    
+                    <!-- First Name and Last Name Inputs -->
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="first_name">First Name</label>
+                            <input type="text" id="first_name" name="first_name" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last_name">Last Name</label>
+                            <input type="text" id="last_name" name="last_name" placeholder="Doe" required>
+                        </div>
+                    </div>
+
+                    <!-- Email and Phone Inputs -->
+                    <div class="form-grid" style="margin-top: 20px;">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="text" id="phone" name="phone" placeholder="+880 1X-XXXX-XXXX">
+                        </div>
+                    </div>
+
+                    <!-- Subject Input -->
+                    <div class="form-group" style="margin-top: 20px;">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we help you?" required>
+                    </div>
+
+                    <!-- Message Textarea -->
+                    <div class="form-group" style="margin-top: 20px;">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="margin-top: 20px; width: 100%; justify-content: center;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+{% endblock %}
+

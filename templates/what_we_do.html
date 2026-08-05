@@ -1,0 +1,137 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}What We Do — Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+
+<section class="page-hero fade-in">
+  <div class="container">
+    <span class="badge">Our Programs</span>
+    <h1>What We Do</h1>
+    <p>Our programs are designed to create lasting change in children's lives.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2 fade-in">
+      <div>
+        <span class="badge">Our Impact</span>
+        <h2>We are changing lives every single day</h2>
+        <p style="margin: 16px 0;">Through targeted programs and community partnerships, Bright Bangladesh Foundation delivers real, measurable change for thousands of children across Bangladesh.</p>
+        <p>From classrooms to clinics, we are there every step of the way.</p>
+        <a href="{% url 'contact' %}" class="btn btn-primary" style="margin-top:28px;">Partner With Us</a>
+      </div>
+      <div class="banner-image fade-in">
+        <img src="{% static 'images/Rectangle_91.png' %}" alt="Our Work"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">Our Programs</span>
+      <h2>What We Care For</h2>
+      <p>Every program we run is built around the real needs of children and families.</p>
+    </div>
+    <div class="grid-3 fade-in">
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">📚</div>
+        <h3>No Child Hungry</h3>
+        <p>We run daily meal programs ensuring no child goes to school or bed hungry.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🎓</div>
+        <h3>Education</h3>
+        <p>We build schools, train teachers, and provide learning materials for every child.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🏥</div>
+        <h3>Healthcare</h3>
+        <p>We provide free medical checkups, vaccinations, and health education.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🏠</div>
+        <h3>No Neglect</h3>
+        <p>We ensure every child has access to shelter, love, and emotional support.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">👨‍👩‍👧</div>
+        <h3>Family Support</h3>
+        <p>We work with families to break cycles of poverty through skill training.</p>
+      </div>
+      <div class="card">
+        <div style="font-size:2rem; margin-bottom:16px;">🌱</div>
+        <h3>Environment</h3>
+        <p>We teach children to care for their environment for a sustainable future.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">On The Ground</span>
+      <h2>Our Work In Action</h2>
+    </div>
+    <div class="grid-4 fade-in">
+      <div class="banner-image">
+        <img src="{% static 'images/Rectangle_91.png' %}" alt="Work 1" style="height:250px; object-fit:cover;"/>
+      </div>
+      <div class="banner-image">
+        <img src="{% static 'images/Rectangle_92.png' %}" alt="Work 2" style="height:250px; object-fit:cover;"/>
+      </div>
+      <div class="banner-image">
+        <img src="{% static 'images/Rectangle_93.png' %}" alt="Work 3" style="height:250px; object-fit:cover;"/>
+      </div>
+      <div class="banner-image">
+        <img src="{% static 'images/Rectangle_94.png' %}" alt="Work 4" style="height:250px; object-fit:cover;"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STRIP -->
+<section class="impact-strip fade-in">
+  <div class="container">
+    <div class="grid-4">
+      <div style="text-align:center;">
+        <div class="stat-number">1,500+</div>
+        <div class="stat-label">Learners</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">$760K+</div>
+        <div class="stat-label">Raised</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">100,000+</div>
+        <div class="stat-label">Supporters</div>
+      </div>
+      <div style="text-align:center;">
+        <div class="stat-number">50,000+</div>
+        <div class="stat-label">Volunteers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt">
+  <div class="container text-center fade-in">
+    <h2>Support us and change the course of a child's life today!</h2>
+    <p style="margin: 16px auto 32px; max-width:500px;">Your support directly funds these life-changing programs.</p>
+    <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+      <a href="{% url 'contact' %}" class="btn btn-primary">Donate Now</a>
+      <a href="{% url 'contact' %}" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

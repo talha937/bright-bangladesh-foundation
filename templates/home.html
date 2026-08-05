@@ -1,0 +1,149 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home — Bright Bangladesh Foundation{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content fade-in">
+        <span class="badge">Together We Can</span>
+        <h1>Welcome to <span>Bright Bangladesh</span> <em>Foundation</em></h1>
+        <p class="hero-subtitle">We’ve worked on improving the lives of over 25,000 young people through direct practice.Young people from different backgrounds have a huge impact on us and all our activities. They highlight those parts of the society that are broken, so we can help them in all possible ways to regain hope and flourish in life.</p>
+        <div class="hero-buttons">
+          <a href="{% url 'contact' %}" class="btn btn-primary">Donate Now</a>
+          <a href="{% url 'what_we_do' %}" class="btn btn-outline">What We Do</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-number">2500+</div>
+            <div class="stat-label">Learners</div>
+          </div>
+          <div>
+            <div class="stat-number">300K+</div>
+            <div class="stat-label">Raised</div>
+          </div>
+          <div>
+            <div class="stat-number">25,000</div>
+            <div class="stat-label">Supporters</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image fade-in">
+        <img src="{% static 'images/impact-1.png' %}" alt="Children"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT PHOTOS -->
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">Our Impact</span>
+      <h2>Changing Lives Every Day</h2>
+      <p>We have impacted the lives of more than 25,000 children across Bangladesh.</p>
+    </div>
+    <div class="grid-3 fade-in">
+      <div class="banner-image">
+        <img src="{% static 'images/impact-2.png' %}" alt="Children" style="height:300px; object-fit:cover; border-radius:16px;"/>
+      </div>
+      <div class="banner-image">
+        <img src="{% static 'images/impact-3.png' %}" alt="Children" style="height:300px; object-fit:cover; border-radius:16px;"/>
+      </div>
+      <div class="banner-image">
+        <img src="{% static 'images/impact.jpg' %}" alt="Children" style="height:300px; object-fit:cover; border-radius:16px;"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">Our Programs</span>
+      <h2>What We Do</h2>
+      <p>We work tirelessly to provide children with the tools they need to thrive.</p>
+      <a href="{% url 'what_we_do' %}" class="btn btn-outline" style="margin-top:20px;">Learn More</a>
+    </div>
+    <div class="grid-4 fade-in">
+      <div class="card">
+        <div class="card-icon">📚</div>
+        <h3>No Child Hungry</h3>
+        <p>Providing nutritious meals to children in need across the country.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎓</div>
+        <h3>Education</h3>
+        <p>Giving every child access to quality education and learning resources.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏥</div>
+        <h3>Healthcare</h3>
+        <p>Delivering essential medical support to vulnerable children.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💚</div>
+        <h3>No Neglect</h3>
+        <p>Ensuring no child is left without care, shelter, and support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STRIP -->
+<section class="impact-strip fade-in">
+  <div class="container">
+    <div class="grid-4">
+      <div>
+        <div class="stat-number">1,500+</div>
+        <div class="stat-label">Learners</div>
+      </div>
+      <div>
+        <div class="stat-number">$760K+</div>
+        <div class="stat-label">Raised</div>
+      </div>
+      <div>
+        <div class="stat-number">100,000+</div>
+        <div class="stat-label">Supporters</div>
+      </div>
+      <div>
+        <div class="stat-number">50,000+</div>
+        <div class="stat-label">Volunteers</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading centered fade-in">
+      <span class="badge">Our Partners</span>
+      <h2>Organizations That Trust Us</h2>
+    </div>
+    <div class="partners-banner fade-in">
+      <img src="{% static 'images/partner-logo.png' %}" alt="Our Partners"/>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt">
+  <div class="container text-center fade-in">
+    <h2>Support us and change the course of a child's life today!</h2>
+    <p style="margin: 16px auto 32px; max-width: 500px;">Every donation, no matter the size, makes a real difference in the life of a child.</p>
+    <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+      <a href="{% url 'contact' %}" class="btn btn-primary">Donate Now</a>
+      <a href="{% url 'contact' %}" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
